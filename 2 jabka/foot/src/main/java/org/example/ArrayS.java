@@ -49,7 +49,7 @@ public class ArrayTask {
                 }
                 numbers = newNum;
             }
-            System.out.println("Резик: " + Arrays.toString(numbers));
+            System.out.println("Итог: " + Arrays.toString(numbers));
         }
     }
 }
