@@ -9,12 +9,12 @@ public class ArrayTask {
         Scanner sc = new Scanner(System.in);
 
         while (true) {
-            System.out.println("массивчик: " + Arrays.toString(numbers));
+            System.out.println("Массив: " + Arrays.toString(numbers));
             System.out.print("1 - добавить, 2 - удалить, 0 - Выйти:  ");
             int action = sc.nextInt();
 
             if (action == 0) {
-                System.out.println("Все бб!!!");
+                System.out.println("Удачи! Мы вас покидаем");
                 break;
             }
             if (action != 1 && action != 2) {
@@ -22,7 +22,7 @@ public class ArrayTask {
             }
 
             if (action == 1) {
-                System.out.print("Числяки: ");
+                System.out.print("Введите число которое хотите: ");
                 int value = sc.nextInt();
 
                 int[] newNum = new int[numbers.length + 1];
