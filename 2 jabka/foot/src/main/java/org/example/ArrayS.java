@@ -17,10 +17,6 @@ public class ArrayTask {
                 System.out.println("Удачи! Мы вас покидаем");
                 break;
             }
-            if (action != 1 && action != 2) {
-                System.out.println("Там 1 или 2 или 0");
-            }
-
             if (action == 1) {
                 System.out.print("Введите число которое хотите: ");
                 int value = sc.nextInt();
@@ -32,7 +28,12 @@ public class ArrayTask {
                 }
                 newNum[numbers.length] = value;
                 numbers = newNum;
-            } else {
+            } 
+            if (action != 1 && action != 2) {
+                System.out.println("Там 1 или 2 или 0");
+            }
+
+            else {
                 System.out.print("Индекс: ");
                 int index = sc.nextInt();
                 if (index < 0 || index >= numbers.length) {
